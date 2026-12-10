@@ -1,4 +1,4 @@
-# 🌿 Rural Health Assistant
+# Rural Health Assistant
 ### Multilingual Symptom Guidance & Healthcare Information Platform
 
 Rural Health Assistant is a multilingual web application designed to make basic health information more accessible to rural and underserved communities. It allows users to describe their health concerns in natural language and receive structured, easy-to-understand educational guidance in **English, Hindi, and Telugu**.
@@ -7,7 +7,7 @@ The platform combines a React frontend with a Python FastAPI backend, an optiona
 
 ---
 
-## ✨ Features
+## Features
 
 - **Multilingual Health Assistant:** Interact in English, Hindi, and Telugu.
 - **Symptom Guidance:** Enter symptoms, duration, and severity to receive structured educational guidance.
@@ -22,7 +22,7 @@ The platform combines a React frontend with a Python FastAPI backend, an optiona
 
 ---
 
-## 🛠️ Technology Stack
+## Technology Stack
 
 | Category | Technologies |
 |---|---|
@@ -42,7 +42,7 @@ The platform combines a React frontend with a Python FastAPI backend, an optiona
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 ```text
 Healthcare-System/
@@ -108,7 +108,7 @@ Healthcare-System/
 
 ---
 
-## ⚙️ Installation & Setup
+## Installation & Setup
 
 ### Prerequisites
 
@@ -182,34 +182,25 @@ copy .env.example .env
 
 ---
 
-## 🔑 Environment Configuration
+## Environment Configuration
 
-The application supports optional LLM integration and MongoDB configuration.
+The application supports optional environment variables for backend configuration, LLM integration, and MongoDB connectivity.
 
-Configure the backend settings in `backend/.env`:
+1. Create a `.env` file inside the `backend/` directory.
+2. Add the required configuration values:
 
 ```env
 PORT=8000
+LLM_API_KEY=your_api_key
+LLM_API_URL=your_api_endpoint
+LLM_MODEL=your_model_name
 
-LLM_API_KEY=
-LLM_API_URL=https://api.openai.com/v1/chat/completions
-LLM_MODEL=gpt-4o-mini
-
-MONGODB_URI=
-MONGODB_DATABASE=
+MONGODB_URI=your_mongodb_connection_string
+MONGODB_DATABASE=your_database_name
 ```
-
-- `LLM_API_KEY`: API key for an OpenAI-compatible language model provider.
-- `LLM_API_URL`: Chat completion API endpoint.
-- `LLM_MODEL`: Model identifier supported by your provider.
-- `MONGODB_URI`: Optional MongoDB connection string.
-- `MONGODB_DATABASE`: Database name.
-
-**Note:** LLM and MongoDB configuration are optional. The application includes a local health guidance fallback when an LLM API is unavailable.
-
 ---
 
-## ▶️ Running the Application
+## Running the Application
 
 You need two terminals to run the backend and frontend.
 
@@ -230,7 +221,7 @@ npm run dev
 ```
 ---
 
-## 🧩 Application Modules
+##  Application Modules
 
 | Module | Description |
 |---|---|
@@ -243,7 +234,7 @@ npm run dev
 
 ---
 
-## 🧠 AI & Safety Architecture
+##  AI & Safety Architecture
 
 The backend uses a layered approach to process user health concerns.
 
@@ -262,7 +253,7 @@ The backend uses a layered approach to process user health concerns.
 
 ---
 
-## 🧪 Running Tests
+##  Running Tests
 
 Navigate to the backend directory and execute:
 
@@ -274,7 +265,7 @@ The test suite checks API functionality, multilingual responses, input validatio
 
 ---
 
-## 🔮 Future Enhancements
+## Future Enhancements
 
 - Expand multilingual health information.
 - Improve speech recognition and voice accessibility.
@@ -284,7 +275,7 @@ The test suite checks API functionality, multilingual responses, input validatio
 
 ---
 
-## 🩺 Medical Disclaimer
+## Medical Disclaimer
 
 Rural Health Assistant is developed for educational, informational, and demonstration purposes only. It is not a certified medical device and does not provide clinical diagnoses, personalized treatment plans, or prescription dosages.
 
@@ -294,4 +285,4 @@ The information provided by this application should not replace professional med
 
 ---
 
-⭐ If you find this project useful, consider giving the repository a star.
+If you find this project useful, consider giving the repository a star.
